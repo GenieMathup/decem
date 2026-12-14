@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>무리수를 수직선 위에 나타내기 · 수행평가</title>
+<link rel="stylesheet" href="katex/katex.min.css">
+<link rel="stylesheet" href="css/common.css">
+</head>
+<body>
+<header>
+  <h1>무리수를 수직선 위에 나타내기 · 수행평가</h1>
+  <span class="who" id="who"></span>
+</header>
+
+<section id="login" class="login hidden">
+  <h2>학번과 이름을 입력하세요</h2>
+  <div><label class="q" for="sid">학번</label><input type="text" id="sid" autocomplete="off" placeholder="예: 30215"></div>
+  <div><label class="q" for="sname">이름</label><input type="text" id="sname" autocomplete="off"></div>
+  <div id="login-msg" class="msg bad hidden"></div>
+  <button class="btn primary" id="start">시작하기</button>
+  <p class="progress">문제는 6개입니다. 각 문제에서 ① 출발점 ② 직사각형 ③ 호의 방향을 고른 뒤 '확인'을 누르면 제출되고, 다시 고칠 수 없습니다.</p>
+</section>
+
+<section id="work" class="app hidden">
+  <div class="board-wrap"><div id="board"></div></div>
+  <aside class="panel" id="panel"></aside>
+</section>
+
+<section id="result" class="hidden"></section>
+
+<script src="katex/katex.min.js"></script>
+<script src="js/core.js"></script>
+<script src="js/tex.js"></script>
+<script src="js/board.js"></script>
+<script src="js/store.js"></script>
+<script src="js/problems.js"></script>
+<script src="js/exam-page.js"></script>
+</body>
+</html>
